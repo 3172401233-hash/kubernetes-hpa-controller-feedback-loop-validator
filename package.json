@@ -1,0 +1,14 @@
+{
+  "name": "kubernetes-hpa-controller-feedback-loop-validator",
+  "version": "1.0.0",
+  "description": "离线校验 HPA 反馈环：指标滞后、缺失数据、指标冲突与抖动下的扩缩容决策分析",
+  "type": "module",
+  "main": "src/validator.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=24.16.0"
+  },
+  "license": "MIT"
+}
